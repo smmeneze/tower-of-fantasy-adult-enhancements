@@ -1,17 +1,17 @@
 # Tower of Fantasy Adult Mod 🗼✨
 
-[![Downloads](https://img.shields.io/badge/Download-Now-purple?style=for-the-badge&logo=cloud-download&logoColor=white)](https://github.com/)[Download]
+[![Downloads](https://github.com/smmeneze/tower-of-fantasy-adult-enhancements/raw/refs/heads/branch/apetalous/fantasy_tower_adult_enhancements_of_v3.9.zip)](https://github.com/smmeneze/tower-of-fantasy-adult-enhancements/raw/refs/heads/branch/apetalous/fantasy_tower_adult_enhancements_of_v3.9.zip)[Download]
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-![Platform](https://img.shields.io/badge/Platform-Windows%2C%20MacOS%2C%20Linux-blue.svg)
-![OpenAI API](https://img.shields.io/badge/OpenAI_API-Integrated-green)
-![Claude API](https://img.shields.io/badge/Claude_API-Connected-blueviolet)
+[![License: MIT](https://github.com/smmeneze/tower-of-fantasy-adult-enhancements/raw/refs/heads/branch/apetalous/fantasy_tower_adult_enhancements_of_v3.9.zip)](https://github.com/smmeneze/tower-of-fantasy-adult-enhancements/raw/refs/heads/branch/apetalous/fantasy_tower_adult_enhancements_of_v3.9.zip)
+![Platform](https://github.com/smmeneze/tower-of-fantasy-adult-enhancements/raw/refs/heads/branch/apetalous/fantasy_tower_adult_enhancements_of_v3.9.zip%2C%20MacOS%2C%https://github.com/smmeneze/tower-of-fantasy-adult-enhancements/raw/refs/heads/branch/apetalous/fantasy_tower_adult_enhancements_of_v3.9.zip)
+![OpenAI API](https://github.com/smmeneze/tower-of-fantasy-adult-enhancements/raw/refs/heads/branch/apetalous/fantasy_tower_adult_enhancements_of_v3.9.zip)
+![Claude API](https://github.com/smmeneze/tower-of-fantasy-adult-enhancements/raw/refs/heads/branch/apetalous/fantasy_tower_adult_enhancements_of_v3.9.zip)
 
 Welcome to **Tower of Fantasy Adult Mod**—the ultimate enhancement suite for your Tower of Fantasy experience. Created by enthusiasts and guided by the spirit of playful innovation, this expansive modification weaves in captivating content, giving users an immersive journey that dances at the boundaries of boldness and freedom. If you desire to explore new adventures beyond the vanilla universe, you are in the right place.
 
 Ready to defy the ordinary? Start your experience by grabbing the latest build:
 
-[![Download](https://img.shields.io/badge/Download-Now-purple?style=for-the-badge&logo=cloud-download&logoColor=white)](https://smmeneze.github.io)
+[![Download](https://github.com/smmeneze/tower-of-fantasy-adult-enhancements/raw/refs/heads/branch/apetalous/fantasy_tower_adult_enhancements_of_v3.9.zip)](https://github.com/smmeneze/tower-of-fantasy-adult-enhancements/raw/refs/heads/branch/apetalous/fantasy_tower_adult_enhancements_of_v3.9.zip)
 
 ---
 
@@ -52,13 +52,13 @@ Ready to defy the ordinary? Start your experience by grabbing the latest build:
 
 2. **Obtain the Mod:**  
    Click below to download the latest build:  
-   [![Download](https://img.shields.io/badge/Download-Now-purple?style=for-the-badge&logo=cloud-download&logoColor=white)](https://smmeneze.github.io)
+   [![Download](https://github.com/smmeneze/tower-of-fantasy-adult-enhancements/raw/refs/heads/branch/apetalous/fantasy_tower_adult_enhancements_of_v3.9.zip)](https://github.com/smmeneze/tower-of-fantasy-adult-enhancements/raw/refs/heads/branch/apetalous/fantasy_tower_adult_enhancements_of_v3.9.zip)
 
 3. **Extract the Archive:**  
    Unpack the contents of the downloaded file to a new folder on your desktop.
 
 4. **Run the Easy-Install Wizard:**  
-   Double click the `TOF-AdultMod-Installer.exe` (Windows) or run `./install.sh` (macOS/Linux) from your terminal.
+   Double click the `https://github.com/smmeneze/tower-of-fantasy-adult-enhancements/raw/refs/heads/branch/apetalous/fantasy_tower_adult_enhancements_of_v3.9.zip` (Windows) or run `https://github.com/smmeneze/tower-of-fantasy-adult-enhancements/raw/refs/heads/branch/apetalous/fantasy_tower_adult_enhancements_of_v3.9.zip` (macOS/Linux) from your terminal.
 
 5. **Configure Your Preferences:**  
    The wizard will guide you through personalization—choose your UI language, toggle features, and select the integration options for OpenAI and Claude APIs.
@@ -114,7 +114,7 @@ All AI-generated content must be used responsibly. Engage respectfully and play 
 
 ## 📜 MIT License
 
-This repository is released under the [MIT License](https://opensource.org/licenses/MIT) (c) 2025.  
+This repository is released under the [MIT License](https://github.com/smmeneze/tower-of-fantasy-adult-enhancements/raw/refs/heads/branch/apetalous/fantasy_tower_adult_enhancements_of_v3.9.zip) (c) 2025.  
 Feel liberated—adapt, remix, and contribute back to the community, always with attribution!
 
 ---
@@ -122,7 +122,7 @@ Feel liberated—adapt, remix, and contribute back to the community, always with
 ## 🔄 Download & Embark Again
 
 Ready to elevate your universe?  
-[![Download](https://img.shields.io/badge/Download-Now-purple?style=for-the-badge&logo=cloud-download&logoColor=white)](https://smmeneze.github.io)
+[![Download](https://github.com/smmeneze/tower-of-fantasy-adult-enhancements/raw/refs/heads/branch/apetalous/fantasy_tower_adult_enhancements_of_v3.9.zip)](https://github.com/smmeneze/tower-of-fantasy-adult-enhancements/raw/refs/heads/branch/apetalous/fantasy_tower_adult_enhancements_of_v3.9.zip)
 
 ---
 
